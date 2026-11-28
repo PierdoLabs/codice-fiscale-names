@@ -19,7 +19,7 @@ So:
 
 ### Rules for data sources
 
-- Only sources with an **open licence** that allows redistribution, with the licence stated. The attribution must be added to both READMEs (`README.md` and `README.it.md`) and, if it is a new kind of licence, to `LICENSE`.
+- Only sources with an **open licence** that allows redistribution, with the licence stated. The attribution must be added to both READMEs (`README.md` and `README.it.md`) and, if it is a new kind of licence, to [NOTICE.md](NOTICE.md).
 - Official statistics and open data from public bodies are preferred. Wikidata is already included.
 - **Never** datasets derived from leaks, scraping or personal data collected without a legal basis (for example the many datasets derived from the 2021 Facebook leak).
 
@@ -48,7 +48,7 @@ Quindi:
 
 ### Regole per le fonti di dati
 
-- Solo fonti con **licenza aperta** che permetta la ridistribuzione, indicando la licenza. L'attribuzione va aggiunta in entrambi i README (`README.md` e `README.it.md`) e, se è un tipo di licenza nuovo, nella `LICENSE`.
+- Solo fonti con **licenza aperta** che permetta la ridistribuzione, indicando la licenza. L'attribuzione va aggiunta in entrambi i README (`README.md` e `README.it.md`) e, se è un tipo di licenza nuovo, in [NOTICE.md](NOTICE.md).
 - Sono preferite le statistiche ufficiali e gli open data di enti pubblici. Wikidata è già inclusa.
 - **Mai** dataset derivati da leak, scraping o dati personali raccolti senza base giuridica (per esempio i tanti dataset derivati dal leak di Facebook del 2021).
 

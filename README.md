@@ -41,7 +41,7 @@ The files are rebuilt from the main library with `composer build-names`, which w
 
 ## Licences and attributions
 
-The dictionary is a derived work from several sources, each with its own licence. Anyone reusing this data must credit all of them.
+The dictionary is a derived work from several sources, each with its own licence. Anyone reusing this data must credit all of them and keep the [NOTICE](NOTICE.md). The compilation is released under [CC BY 4.0](LICENSE).
 
 | Source | Country | Licence / attribution |
 |---|---|---|

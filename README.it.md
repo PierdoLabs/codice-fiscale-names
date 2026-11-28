@@ -41,7 +41,7 @@ I file si rigenerano dalla libreria principale con `composer build-names`, che s
 
 ## Licenze e attribuzioni
 
-Il dizionario è un'opera derivata da più fonti, ognuna con la sua licenza. Chi riusa questi dati deve citarle tutte.
+Il dizionario è un'opera derivata da più fonti, ognuna con la sua licenza. Chi riusa questi dati deve citarle tutte e mantenere la [nota](NOTICE.md). La raccolta è distribuita con licenza [CC BY 4.0](LICENSE).
 
 | Fonte | Paese | Licenza / attribuzione |
 |---|---|---|
