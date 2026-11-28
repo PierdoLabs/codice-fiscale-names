@@ -1,0 +1,16 @@
+{
+    "name": "pierdolabs/codice-fiscale-names",
+    "description": "Dizionario di nomi e cognomi per paese e provincia italiana (Wikidata + statistiche ufficiali), usato da pierdolabs/codice-fiscale per CodiceFiscale::suggestNames().",
+    "type": "library",
+    "license": "CC-BY-4.0",
+    "keywords": ["codice fiscale", "nomi", "cognomi", "first names", "surnames", "name frequency", "dataset"],
+    "authors": [
+        {
+            "name": "Pierdomenico Guarnieri"
+        }
+    ],
+    "require": {
+        "php": ">=7.4"
+    },
+    "minimum-stability": "stable"
+}
