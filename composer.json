@@ -4,11 +4,16 @@
     "type": "library",
     "license": "CC-BY-4.0",
     "keywords": ["codice fiscale", "nomi", "cognomi", "first names", "surnames", "name frequency", "dataset"],
+    "homepage": "https://github.com/PierdoLabs/codice-fiscale-names",
     "authors": [
         {
             "name": "Pierdomenico Guarnieri"
         }
     ],
+    "support": {
+        "issues": "https://github.com/PierdoLabs/codice-fiscale-names/issues",
+        "source": "https://github.com/PierdoLabs/codice-fiscale-names"
+    },
     "require": {
         "php": ">=7.4"
     },

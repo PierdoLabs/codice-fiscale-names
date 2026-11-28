@@ -53,7 +53,7 @@ Il dizionario è un'opera derivata da più fonti, ognuna con la sua licenza. Chi
 | SSB | Norvegia | CC BY 4.0, Statistics Norway |
 | SCB | Svezia | CC BY 4.0, Statistics Sweden |
 | ONS | Inghilterra e Galles | Open Government Licence v3.0, "Source: Office for National Statistics" |
-| Statistik Austria | Austria | CC BY 4.0, "Quelle: Statistik Austria" (licenza da riconfermare) |
+| Statistik Austria | Austria | condizioni d'uso di Statistik Austria (uso libero, anche commerciale, citando la fonte): "Fonte: STATISTIK AUSTRIA; dati elaborati" |
 | UCI Gender by Name (DOI 10.24432/C55G7X) | USA, Canada, Australia | CC BY 4.0 |
 
 Nessun dato proviene da leak o da scraping di social network.
