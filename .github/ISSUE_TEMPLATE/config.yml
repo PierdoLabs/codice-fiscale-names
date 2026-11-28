@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Library bugs (codice-fiscale) / Bug della libreria (codice-fiscale)
+    url: https://github.com/PierdoLabs/codice-fiscale/issues/new/choose
+    about: Problems with suggestNames() or the library itself / Problemi con suggestNames() o con la libreria
+  - name: Questions / Domande
+    url: https://github.com/orgs/PierdoLabs/discussions/categories/q-a
+    about: Ask for help in Discussions / Chiedi aiuto nelle Discussions
+  - name: Security or personal data / Sicurezza o dati personali
+    url: https://github.com/PierdoLabs/codice-fiscale-names/security/policy
+    about: Report privately, never in a public issue / Segnala in privato, mai in una issue pubblica

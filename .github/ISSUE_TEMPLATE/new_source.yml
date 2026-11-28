@@ -1,0 +1,45 @@
+name: New data source / Nuova fonte di dati
+description: Propose a new open source of names or surnames / Proponi una nuova fonte aperta di nomi o cognomi
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **EN** Only sources with an open licence that allows redistribution. Never datasets derived from leaks or scraping.
+
+        **IT** Solo fonti con licenza aperta che permetta la ridistribuzione. Mai dataset derivati da leak o scraping.
+  - type: input
+    id: name
+    attributes:
+      label: Source / Fonte
+      description: Publisher and dataset name / Ente e nome del dataset
+      placeholder: "Statistics Finland, first names"
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: URL
+      description: Link to the dataset or its download / Link al dataset o al suo download
+    validations:
+      required: true
+  - type: input
+    id: licence
+    attributes:
+      label: Licence / Licenza
+      description: With a link to the licence or terms of use / Con un link alla licenza o alle condizioni d'uso
+      placeholder: "CC BY 4.0"
+    validations:
+      required: true
+  - type: input
+    id: coverage
+    attributes:
+      label: Coverage / Copertura
+      description: Country or area, first names and/or surnames, years, births or residents / Paese o area, nomi e/o cognomi, anni, nati o residenti
+    validations:
+      required: true
+  - type: textarea
+    id: format
+    attributes:
+      label: Format / Formato
+      description: File format (CSV, XLSX, API…) and anything useful to read it / Formato del file (CSV, XLSX, API…) e ciò che serve per leggerlo

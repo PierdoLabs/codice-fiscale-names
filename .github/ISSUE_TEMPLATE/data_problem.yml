@@ -1,0 +1,52 @@
+name: Data problem / Problema nei dati
+description: A name is missing, wrong or ranked oddly / Un nome manca, è sbagliato o ha una posizione strana
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **EN** Use invented data only: never paste the fiscal code or the data of a real person. If you think the dictionary contains data about a specific private person, follow the [security policy](https://github.com/PierdoLabs/codice-fiscale-names/blob/main/SECURITY.md) instead.
+
+        **IT** Usa solo dati inventati: non incollare mai il codice fiscale o i dati di una persona reale. Se pensi che il dizionario contenga dati su una specifica persona privata, segui invece la [politica di sicurezza](https://github.com/PierdoLabs/codice-fiscale-names/blob/main/SECURITY.md).
+
+        You can write in English or Italian. / Puoi scrivere in italiano o in inglese.
+  - type: input
+    id: version
+    attributes:
+      label: Package version / Versione del pacchetto
+      description: "composer show pierdolabs/codice-fiscale-names"
+      placeholder: "1.0.1"
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Type / Tipo
+      options:
+        - First name / Nome
+        - Surname / Cognome
+    validations:
+      required: true
+  - type: input
+    id: triplet
+    attributes:
+      label: Triplet / Tripletta
+      description: The 3 letters of the fiscal code (for example RSS or MRA) / Le 3 lettere del codice fiscale (per esempio RSS o MRA)
+      placeholder: "RSS"
+    validations:
+      required: true
+  - type: input
+    id: scope
+    attributes:
+      label: Country or province / Paese o provincia
+      description: ISO3 country code or Italian province (for example ITA, FRA, IT-RM) / Codice ISO3 del paese o provincia italiana (per esempio ITA, FRA, IT-RM)
+      placeholder: "IT-RM"
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong / Cosa non va
+      description: What you get, what you expected, and why (a public statistic or source is welcome) / Cosa ottieni, cosa ti aspettavi, e perché (una statistica o fonte pubblica è benvenuta)
+    validations:
+      required: true
