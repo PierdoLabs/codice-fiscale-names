@@ -6,6 +6,12 @@ Tutte le modifiche rilevanti sono elencate qui, in inglese e in italiano. Il for
 
 ## [Unreleased]
 
+## [1.0.3] - 2026-11-30
+
+### Changed / Modificato
+
+- Minimum PHP version lowered from 7.4 to 7.3, like `pierdolabs/codice-fiscale` 1.0.3. The package only contains data, so it never needed 7.4. / Versione minima di PHP abbassata da 7.4 a 7.3, come `pierdolabs/codice-fiscale` 1.0.3. Il pacchetto contiene solo dati, quindi non ha mai richiesto la 7.4.
+
 ## [1.0.2] - 2026-11-28
 
 ### Added / Aggiunto
@@ -34,7 +40,8 @@ Tutte le modifiche rilevanti sono elencate qui, in inglese e in italiano. Il for
 
 - First release: 333 TSV files (world, countries, Italian provinces) with first names and surnames by fiscal code triplet, from Wikidata and official statistics. / Prima versione: 333 file TSV (mondo, paesi, province italiane) con nomi e cognomi per tripletta del codice fiscale, da Wikidata e statistiche ufficiali.
 
-[Unreleased]: https://github.com/PierdoLabs/codice-fiscale-names/compare/v1.0.2...HEAD
+[Unreleased]: https://github.com/PierdoLabs/codice-fiscale-names/compare/v1.0.3...HEAD
+[1.0.3]: https://github.com/PierdoLabs/codice-fiscale-names/compare/v1.0.2...v1.0.3
 [1.0.2]: https://github.com/PierdoLabs/codice-fiscale-names/compare/v1.0.1...v1.0.2
 [1.0.1]: https://github.com/PierdoLabs/codice-fiscale-names/compare/v1.0.0...v1.0.1
 [1.0.0]: https://github.com/PierdoLabs/codice-fiscale-names/releases/tag/v1.0.0
